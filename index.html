@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tip Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>💸 Tip Calculator</h1>
+    <form id="tipForm">
+      <label for="bill">Bill Amount ($)</label>
+      <input type="number" id="bill" placeholder="Enter bill amount" required />
+
+      <label for="tip">Tip Percentage (%)</label>
+      <input type="number" id="tip" placeholder="Enter tip percentage" required />
+
+      <label for="people">Split Between (optional)</label>
+      <input type="number" id="people" placeholder="e.g. 2" min="1" />
+
+      <button type="submit">Calculate</button>
+    </form>
+
+    <div class="results hidden" id="results">
+      <p>Tip Amount: <span id="tipAmount">$0.00</span></p>
+      <p>Total Bill: <span id="total">$0.00</span></p>
+      <p id="perPersonSection" class="hidden">Per Person: <span id="perPerson">$0.00</span></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
