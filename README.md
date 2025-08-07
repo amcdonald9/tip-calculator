@@ -21,11 +21,8 @@ The **Tip Calculator** is a simple and responsive web app designed to help users
 
 ## Demo
 
-Coming soon...
+https://amcdonald9.github.io/tip-calculator/
 
-## Screenshots
-
-Coming soon...
 
 ## Installation
 
